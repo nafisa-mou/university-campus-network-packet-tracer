@@ -41,12 +41,7 @@ This project simulates a real-world university campus where Academic labs (CSE, 
 
 ---
 
-## Network Topology & Verification
-*(Add your uploaded screenshots here using Markdown image syntax, e.g.:)*
-- `![Full Topology](topology.png)`
-- `![University Portal](portal.png)`
 
----
 
 ## How to Run Locally
 1. Download `University_Network_project.pkt` from this repository.
